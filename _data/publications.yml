@@ -1,3 +1,13 @@
+  - citation: 'Shevanka De Silva et al., Inflammation in bladder cancer. landscape: biological insights and clinical significance. **Am J Clin Exp Urol.**. 2026'
+    date: 202612
+    image: '/static/img/research/ajceu0014-0170.png'
+    pmid: 43100983
+    pmcid: PMC13809604
+    pdf: '/static/pdf/raphaDCs.pdf'
+    links:
+      - name: "Am J Clin Exp Urol."
+        url: 'https://e-century.us/files/ajceu/14/5/ajceu0175672.pdf'
+        
   - citation: 'Mattiuz et al., Dendritic cells control tertiary lymphoid structure development and maintenance in cancer. **Science**. 2026'
     date: 202609
     image: '/static/img/research/raphaDCs.png'
