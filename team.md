@@ -55,11 +55,11 @@ High School Intern (Summer 2026)
 High School Intern (Summer 2025 & Summer 2026)    
 
 #### Yohei Nose
-Postdoctoral fellow (2024-2025).
+Postdoctoral fellow (2024-2025)
 Principal Mentor: Sacha Gnjatic
 
 #### Avni Chandra
-High School Intern (2025)  
+High School Intern (2025)
 
 #### Ordania Gonzalez
 High School Intern (2025)    
